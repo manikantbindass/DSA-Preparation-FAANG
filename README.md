@@ -57,30 +57,30 @@ This repository tracks my FAANG-level DSA preparation with Java, Python, and Go 
 ## Progress Dashboard
 
 <!-- LEETCODE-STATS:START -->
-Last synced: 2026-12-01 01:19 UTC
+Last synced: 2026-12-02 01:29 UTC
 
 ### 🚀 LeetCode Stats
 
-![LeetCode Rank](https://img.shields.io/badge/Rank-172007-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
-![Solved](https://img.shields.io/badge/Solved-562-22c55e?style=for-the-badge)
-![Goal](https://img.shields.io/badge/Goal-562%2F1000-f59e0b?style=for-the-badge)
+![LeetCode Rank](https://img.shields.io/badge/Rank-171426-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-563-22c55e?style=for-the-badge)
+![Goal](https://img.shields.io/badge/Goal-563%2F1000-f59e0b?style=for-the-badge)
 
 | Metric | Progress |
 |---|---:|
-| Rank | 172,007 |
-| Solved | 562 |
-| Easy | 145 |
-| Medium | 298 |
+| Rank | 171,426 |
+| Solved | 563 |
+| Easy | 144 |
+| Medium | 300 |
 | Hard | 119 |
-| Goal progress | 562 / 1000, 56.2% |
+| Goal progress | 563 / 1000, 56.3% |
 
-![Overall Goal Progress](https://progress-bar.xyz/56/?scale=100&title=Goal+562%2F1000&width=700&color=22c55e&suffix=%25)
+![Overall Goal Progress](https://progress-bar.xyz/56/?scale=100&title=Goal+563%2F1000&width=700&color=22c55e&suffix=%25)
 
 ```mermaid
 pie showData
     title Solved Problems by Difficulty
-    "Easy" : 145
-    "Medium" : 298
+    "Easy" : 144
+    "Medium" : 300
     "Hard" : 119
 ```
 
