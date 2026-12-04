@@ -15,15 +15,15 @@
     "sourceStatus": "ok",
     "topPercentage": 0.14
   },
-  "generatedAt": "2026-12-04 07:34 UTC",
+  "generatedAt": "2026-12-04 20:26 UTC",
   "goal": 1000,
   "leetcode": {
-    "easySolved": 144,
-    "goalProgressPercent": 56.5,
+    "easySolved": 145,
+    "goalProgressPercent": 56.6,
     "hardSolved": 120,
     "mediumSolved": 301,
-    "ranking": 170276,
-    "totalSolved": 565
+    "ranking": 169694,
+    "totalSolved": 566
   },
   "profileUrl": "https://leetcode.com/u/manikantbindass/",
   "username": "manikantbindass"
