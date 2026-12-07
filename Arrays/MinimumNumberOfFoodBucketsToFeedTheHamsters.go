@@ -69,8 +69,6 @@
  * Topics: String, Dynamic Programming, Greedy
  * Time Complexity: O(n²) typical DP
  * Space Complexity: O(n) or O(n²)
- * Runtime: 0 ms
- * Memory: 42 MB
  */
 
 /*
