@@ -69,8 +69,6 @@
  * Topics: Array, Hash Table, Simulation
  * Time Complexity: O(n)
  * Space Complexity: O(n)
- * Runtime: 0 ms
- * Memory: 42.2 MB
  */
 
 /*
