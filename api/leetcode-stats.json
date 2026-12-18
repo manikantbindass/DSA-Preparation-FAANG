@@ -1,7 +1,7 @@
 {
   "contest": {
     "attendedContestsCount": 12,
-    "globalRanking": 1184,
+    "globalRanking": 1185,
     "latestContest": {
       "problemsSolved": 4,
       "ranking": 77,
@@ -15,14 +15,14 @@
     "sourceStatus": "ok",
     "topPercentage": 0.14
   },
-  "generatedAt": "2026-12-18 04:21 UTC",
+  "generatedAt": "2026-12-18 12:08 UTC",
   "goal": 1000,
   "leetcode": {
     "easySolved": 146,
     "goalProgressPercent": 57.9,
     "hardSolved": 124,
     "mediumSolved": 309,
-    "ranking": 163224,
+    "ranking": 162655,
     "totalSolved": 579
   },
   "profileUrl": "https://leetcode.com/u/manikantbindass/",
