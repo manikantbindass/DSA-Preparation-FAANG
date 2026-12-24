@@ -57,30 +57,30 @@ This repository tracks my FAANG-level DSA preparation with Java, Python, and Go 
 ## Progress Dashboard
 
 <!-- LEETCODE-STATS:START -->
-Last synced: 2026-12-24 13:25 UTC
+Last synced: 2026-12-24 22:34 UTC
 
 ### 🚀 LeetCode Stats
 
 ![LeetCode Rank](https://img.shields.io/badge/Rank-160095-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
-![Solved](https://img.shields.io/badge/Solved-584-22c55e?style=for-the-badge)
-![Goal](https://img.shields.io/badge/Goal-584%2F1000-f59e0b?style=for-the-badge)
+![Solved](https://img.shields.io/badge/Solved-585-22c55e?style=for-the-badge)
+![Goal](https://img.shields.io/badge/Goal-585%2F1000-f59e0b?style=for-the-badge)
 
 | Metric | Progress |
 |---|---:|
 | Rank | 160,095 |
-| Solved | 584 |
+| Solved | 585 |
 | Easy | 148 |
-| Medium | 310 |
+| Medium | 311 |
 | Hard | 126 |
-| Goal progress | 584 / 1000, 58.4% |
+| Goal progress | 585 / 1000, 58.5% |
 
-![Overall Goal Progress](https://progress-bar.xyz/58/?scale=100&title=Goal+584%2F1000&width=700&color=22c55e&suffix=%25)
+![Overall Goal Progress](https://progress-bar.xyz/58/?scale=100&title=Goal+585%2F1000&width=700&color=22c55e&suffix=%25)
 
 ```mermaid
 pie showData
     title Solved Problems by Difficulty
     "Easy" : 148
-    "Medium" : 310
+    "Medium" : 311
     "Hard" : 126
 ```
 
@@ -94,7 +94,7 @@ pie showData
 |---|---:|
 | Participations | 12 |
 | Contest rating | 2579.7 |
-| Global ranking | 1,185 |
+| Global ranking | 1,187 |
 | Top percentage | 0.14% |
 | Latest recorded contest | Weekly Contest 513 |
 | Latest recorded date | 2026-08-02 02:30 UTC |

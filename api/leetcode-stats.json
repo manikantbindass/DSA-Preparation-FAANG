@@ -1,7 +1,7 @@
 {
   "contest": {
     "attendedContestsCount": 12,
-    "globalRanking": 1185,
+    "globalRanking": 1187,
     "latestContest": {
       "problemsSolved": 4,
       "ranking": 77,
@@ -15,15 +15,15 @@
     "sourceStatus": "ok",
     "topPercentage": 0.14
   },
-  "generatedAt": "2026-12-24 13:25 UTC",
+  "generatedAt": "2026-12-24 22:34 UTC",
   "goal": 1000,
   "leetcode": {
     "easySolved": 148,
-    "goalProgressPercent": 58.4,
+    "goalProgressPercent": 58.5,
     "hardSolved": 126,
-    "mediumSolved": 310,
+    "mediumSolved": 311,
     "ranking": 160095,
-    "totalSolved": 584
+    "totalSolved": 585
   },
   "profileUrl": "https://leetcode.com/u/manikantbindass/",
   "username": "manikantbindass"
