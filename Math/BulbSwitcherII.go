@@ -78,6 +78,8 @@
  * Topics: Math, Bit Manipulation, Depth-First Search, Breadth-First Search
  * Time Complexity: See solution
  * Space Complexity: O(1) to O(n)
+ * Runtime: 0 ms
+ * Memory: 41.2 MB
  */
 
 /*
