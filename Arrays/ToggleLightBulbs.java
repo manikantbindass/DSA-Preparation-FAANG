@@ -67,6 +67,8 @@
  * Topics: Array, Hash Table, Sorting, Simulation
  * Time Complexity: O(n log n)
  * Space Complexity: O(n)
+ * Runtime: 0 ms
+ * Memory: 41.8 MB
  */
 
 class Solution {
