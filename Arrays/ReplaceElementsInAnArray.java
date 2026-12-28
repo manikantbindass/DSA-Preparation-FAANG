@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2388: Replace Elements in an Array
- * Problem Number: 2388
+ * LeetCode Problem 2295: Replace Elements in an Array
+ * Problem Number: 2295
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/replace-elements-in-an-array/
  *
@@ -70,6 +70,9 @@
  * Time Complexity: O(n)
  * Space Complexity: O(n)
  */
+
+import java.util.HashMap;
+import java.util.Map;
 
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {

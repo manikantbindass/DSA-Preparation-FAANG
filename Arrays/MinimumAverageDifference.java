@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2342: Minimum Average Difference
- * Problem Number: 2342
+ * LeetCode Problem 2256: Minimum Average Difference
+ * Problem Number: 2256
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/minimum-average-difference/
  *

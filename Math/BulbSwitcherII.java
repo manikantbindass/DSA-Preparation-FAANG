@@ -82,6 +82,9 @@
  * Memory: 41.2 MB
  */
 
+import java.util.HashSet;
+import java.util.Set;
+
 class Solution {
     public int flipLights(int n, int presses) {
         int[] ops = new int[] {0b111111, 0b010101, 0b101010, 0b100100};

@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2198: Process Restricted Friend Requests
- * Problem Number: 2198
+ * LeetCode Problem 2076: Process Restricted Friend Requests
+ * Problem Number: 2076
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/process-restricted-friend-requests/
  *

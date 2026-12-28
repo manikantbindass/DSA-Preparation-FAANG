@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4230: Longest Arithmetic Sequence After Changing At Most One Element
- * Problem Number: 4230
+ * LeetCode Problem 3872: Longest Arithmetic Sequence After Changing At Most One Element
+ * Problem Number: 3872
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/
  *
@@ -64,6 +64,8 @@
  * Time Complexity: See solution
  * Space Complexity: O(1) to O(n)
  */
+
+import java.util.Arrays;
 
 class Solution {
     public int longestArithmetic(int[] nums) {

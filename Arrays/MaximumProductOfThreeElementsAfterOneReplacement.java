@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4101: Maximum Product of Three Elements After One Replacement
- * Problem Number: 4101
+ * LeetCode Problem 3732: Maximum Product of Three Elements After One Replacement
+ * Problem Number: 3732
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
  *
@@ -83,6 +83,8 @@
  * Time Complexity: O(n log n)
  * Space Complexity: O(1) to O(n)
  */
+
+import java.util.Arrays;
 
 class Solution {
     public long maxProduct(int[] nums) {

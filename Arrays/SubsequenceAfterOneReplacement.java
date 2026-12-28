@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4346: Subsequence After One Replacement
- * Problem Number: 4346
+ * LeetCode Problem 3983: Subsequence After One Replacement
+ * Problem Number: 3983
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/subsequence-after-one-replacement/
  *

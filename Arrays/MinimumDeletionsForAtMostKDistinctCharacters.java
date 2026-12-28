@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 3871: Minimum Deletions for At Most K Distinct Characters
- * Problem Number: 3871
+ * LeetCode Problem 3545: Minimum Deletions for At Most K Distinct Characters
+ * Problem Number: 3545
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
  *
@@ -85,6 +85,8 @@
  * Time Complexity: O(n log n)
  * Space Complexity: O(n)
  */
+
+import java.util.Arrays;
 
 class Solution {
     public int minDeletion(String s, int k) {

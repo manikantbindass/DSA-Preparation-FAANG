@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 1307: Ugly Number III
- * Problem Number: 1307
+ * LeetCode Problem 1201: Ugly Number III
+ * Problem Number: 1201
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/ugly-number-iii/
  *

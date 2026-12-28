@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4264: First Matching Character From Both Ends
- * Problem Number: 4264
+ * LeetCode Problem 3884: First Matching Character From Both Ends
+ * Problem Number: 3884
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/first-matching-character-from-both-ends/
  *

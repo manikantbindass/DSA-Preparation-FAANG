@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4330: Minimum Lights to Illuminate a Road
- * Problem Number: 4330
+ * LeetCode Problem 3964: Minimum Lights to Illuminate a Road
+ * Problem Number: 3964
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/
  *

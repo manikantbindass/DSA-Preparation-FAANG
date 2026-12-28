@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4275: Traffic Signal Color
- * Problem Number: 4275
+ * LeetCode Problem 3894: Traffic Signal Color
+ * Problem Number: 3894
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/traffic-signal-color/
  *

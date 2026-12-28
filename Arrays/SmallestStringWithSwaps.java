@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 1308: Smallest String With Swaps
- * Problem Number: 1308
+ * LeetCode Problem 1202: Smallest String With Swaps
+ * Problem Number: 1202
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/smallest-string-with-swaps/
  *
@@ -74,6 +74,9 @@
  * Runtime: 0 ms
  * Memory: 42.3 MB
  */
+
+import java.util.ArrayList;
+import java.util.List;
 
 class Solution {
     private int[] p;

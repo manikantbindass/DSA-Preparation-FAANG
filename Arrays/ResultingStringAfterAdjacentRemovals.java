@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 3860: Resulting String After Adjacent Removals
- * Problem Number: 3860
+ * LeetCode Problem 3561: Resulting String After Adjacent Removals
+ * Problem Number: 3561
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/resulting-string-after-adjacent-removals/
  *

@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4098: Longest Non-Decreasing Subarray After Replacing at Most One Element
- * Problem Number: 4098
+ * LeetCode Problem 3738: Longest Non-Decreasing Subarray After Replacing at Most One Element
+ * Problem Number: 3738
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
  *
@@ -65,6 +65,8 @@
  * Runtime: 0 ms
  * Memory: 41.9 MB
  */
+
+import java.util.Arrays;
 
 class Solution {
     public int longestSubarray(int[] nums) {

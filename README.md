@@ -5,34 +5,34 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-559-4f6ef7?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-145-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-296-f59e0b?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-118-ef4444?style=flat-square)
+![Total](https://img.shields.io/badge/Total-588-4f6ef7?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-150-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-312-f59e0b?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-126-ef4444?style=flat-square)
 
 | Difficulty | Solved |
 |-----------|--------|
-| 🟢 Easy   | 145 |
-| 🟡 Medium | 296 |
-| 🔴 Hard   | 118 |
-| **Total** | **559** |
+| 🟢 Easy   | 150 |
+| 🟡 Medium | 312 |
+| 🔴 Hard   | 126 |
+| **Total** | **588** |
 
 ## 🕐 Recent Submissions
 
-LeetCode profile counts reflect the Nov 27, 2026 snapshot. The submission list below was last retrieved on Sep 4, 2026.
+Profile counts are from the [saved LeetCode snapshot](api/leetcode-stats.json) on Dec 28, 2026. Dates below show when the Java solutions were added to GitHub. [Browse the solutions](#recently-added-leetcode-solutions).
 
 | Problem | Difficulty | Topics | Date |
 |---------|-----------|--------|------|
-| [#309 Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 Medium | Array, Dynamic Programming | Sep 4, 2026 |
-| [#3090 Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | 🟢 Easy | Hash Table, String, Sliding Window | Sep 4, 2026 |
-| [#3702 Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | 🟡 Medium | Array, Bit Manipulation | Sep 4, 2026 |
-| [#2029 Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | 🟡 Medium | Array, Math, Greedy, Minimax, Counting, Game Theory, Nim Game, Zero-Sum Game | Sep 4, 2026 |
-| [#1563 Stone Game V](https://leetcode.com/problems/stone-game-v/) | 🔴 Hard | Array, Math, Dynamic Programming, Game Theory | Sep 4, 2026 |
-| [#3471 Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | 🟢 Easy | Array, Hash Table | Sep 4, 2026 |
-| [#1386 Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | 🟡 Medium | Array, Hash Table, Greedy, Bit Manipulation | Sep 4, 2026 |
-| [#324 Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/) | 🟡 Medium | Array, Divide and Conquer, Greedy, Sorting, Quickselect | Sep 4, 2026 |
-| [#3069 Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | 🟢 Easy | Array, Simulation | Sep 4, 2026 |
-| [#316 Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/) | 🟡 Medium | String, Stack, Greedy, Monotonic Stack | Sep 4, 2026 |
+| [#3964 Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | 🟡 Medium | Array, Prefix Sum | Dec 28, 2026 |
+| [#3894 Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | 🟢 Easy | Math, String, Simulation | Dec 27, 2026 |
+| [#3842 Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | 🟢 Easy | Array, Hash Table, Sorting, Simulation | Dec 26, 2026 |
+| [#672 Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | 🟡 Medium | Math, Bit Manipulation, Depth-First Search, Breadth-First Search | Dec 25, 2026 |
+| [#319 Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | 🟡 Medium | Math, Brainteaser | Dec 24, 2026 |
+| [#2262 Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | 🔴 Hard | Hash Table, String, Dynamic Programming | Dec 23, 2026 |
+| [#3545 Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | 🟢 Easy | Hash Table, String, Greedy, Sorting, Counting | Dec 22, 2026 |
+| [#2060 Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | 🔴 Hard | String, Dynamic Programming | Dec 21, 2026 |
+| [#2104 Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | 🟡 Medium | Array, Stack, Monotonic Stack | Dec 20, 2026 |
+| [#1961 Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | 🟢 Easy | Array, Two Pointers, String | Dec 20, 2026 |
 
 ---
-*Stats last synced: Fri, 27 Nov 2026 07:12 UTC*
+*Stats last synced: Mon, 28 Dec 2026 15:47 UTC*
 <!-- LEETCODE-AI-SYNC:END -->
 
 <p align="center">
@@ -44,7 +44,7 @@ LeetCode profile counts reflect the Nov 27, 2026 snapshot. The submission list b
   <img src="https://img.shields.io/badge/Language-Java-ef4444?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Language-Python-3776ab?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
   <img src="https://img.shields.io/badge/Language-Go-00add8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Solved-559%20Problems-22c55e?style=for-the-badge" alt="559 solved" />
+  <img src="https://img.shields.io/badge/Solved-588%20Problems-22c55e?style=for-the-badge" alt="588 solved" />
   <img src="https://img.shields.io/badge/Goal-1000%20Problems-2563eb?style=for-the-badge" alt="1000 problem goal" />
 </p>
 
@@ -506,10 +506,42 @@ Graph questions are about modeling relationships, then picking traversal or conn
 
 ## Recently Added LeetCode Solutions
 
-These solution files cover the latest public accepted submissions exposed by LeetCode for the profile. See the Progress Dashboard for the latest saved LeetCode profile totals. This GitHub repository includes 488 tracked topic entries across 1210 solution files, with 466 DSA/Trie entries and 22 SQL/Shell entries in `MySQL`, `SQL`, and `Shell`. Source code is not public through LeetCode's profile API, so language versions here are repo-maintained solutions unless a LeetCode export is added.
+Browse solutions by problem, topic folder, and language. Problem numbers link to LeetCode. The [Progress Dashboard](#progress-dashboard) tracks profile totals separately from the 520 topic entries and 1,274 files in this repository.
 
 | Problem | Topic Folder | Solution |
 |---|---|---|
+| [#3964 Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Arrays | [Java](Arrays/MinimumLightsToIlluminateARoad.java), [Go](Arrays/MinimumLightsToIlluminateARoad.go) |
+| [#3894 Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Math | [Java](Math/TrafficSignalColor.java), [Go](Math/TrafficSignalColor.go) |
+| [#3842 Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Arrays | [Java](Arrays/ToggleLightBulbs.java), [Go](Arrays/ToggleLightBulbs.go) |
+| [#672 Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math | [Java](Math/BulbSwitcherII.java), [Go](Math/BulbSwitcherII.go) |
+| [#319 Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math | [Java](Math/BulbSwitcher.java), [Go](Math/BulbSwitcher.go) |
+| [#2262 Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Arrays | [Java](Arrays/TotalAppealOfAString.java), [Go](Arrays/TotalAppealOfAString.go) |
+| [#3545 Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Arrays | [Java](Arrays/MinimumDeletionsForAtMostKDistinctCharacters.java), [Go](Arrays/MinimumDeletionsForAtMostKDistinctCharacters.go) |
+| [#2060 Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Arrays | [Java](Arrays/CheckIfAnOriginalStringExistsGivenTwoEncodedStrings.java), [Go](Arrays/CheckIfAnOriginalStringExistsGivenTwoEncodedStrings.go) |
+| [#2104 Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Arrays | [Java](Arrays/SumOfSubarrayRanges.java), [Go](Arrays/SumOfSubarrayRanges.go) |
+| [#1961 Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Arrays | [Java](Arrays/CheckIfStringIsAPrefixOfArray.java), [Go](Arrays/CheckIfStringIsAPrefixOfArray.go) |
+| [#3500 Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Arrays | [Java](Arrays/MinimumCostToDivideArrayIntoSubarrays.java), [Go](Arrays/MinimumCostToDivideArrayIntoSubarrays.go) |
+| [#3872 Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Arrays | [Java](Arrays/LongestArithmeticSequenceAfterChangingAtMostOneElement.java), [Go](Arrays/LongestArithmeticSequenceAfterChangingAtMostOneElement.go) |
+| [#3738 Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | [Java](Arrays/LongestNonDecreasingSubarrayAfterReplacingAtMostOneElement.java), [Go](Arrays/LongestNonDecreasingSubarrayAfterReplacingAtMostOneElement.go) |
+| [#1992 Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Arrays | [Java](Arrays/FindAllGroupsOfFarmland.java), [Go](Arrays/FindAllGroupsOfFarmland.go) |
+| [#2088 Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Arrays | [Java](Arrays/CountFertilePyramidsInALand.java), [Go](Arrays/CountFertilePyramidsInALand.go) |
+| [#1844 Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Arrays | [Java](Arrays/ReplaceAllDigitsWithCharacters.java), [Go](Arrays/ReplaceAllDigitsWithCharacters.go) |
+| [#3732 Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | [Java](Arrays/MaximumProductOfThreeElementsAfterOneReplacement.java), [Go](Arrays/MaximumProductOfThreeElementsAfterOneReplacement.go) |
+| [#3983 Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Arrays | [Java](Arrays/SubsequenceAfterOneReplacement.java), [Go](Arrays/SubsequenceAfterOneReplacement.go) |
+| [#2295 Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Arrays | [Java](Arrays/ReplaceElementsInAnArray.java), [Go](Arrays/ReplaceElementsInAnArray.go) |
+| [#2301 Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Arrays | [Java](Arrays/MatchSubstringAfterReplacement.java), [Go](Arrays/MatchSubstringAfterReplacement.go) |
+| [#2256 Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Arrays | [Java](Arrays/MinimumAverageDifference.java), [Go](Arrays/MinimumAverageDifference.go) |
+| [#2086 Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Arrays | [Java](Arrays/MinimumNumberOfFoodBucketsToFeedTheHamsters.java), [Go](Arrays/MinimumNumberOfFoodBucketsToFeedTheHamsters.go) |
+| [#2097 Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Arrays | [Java](Arrays/ValidArrangementOfPairs.java), [Go](Arrays/ValidArrangementOfPairs.go) |
+| [#3561 Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Arrays | [Java](Arrays/ResultingStringAfterAdjacentRemovals.java), [Go](Arrays/ResultingStringAfterAdjacentRemovals.go) |
+| [#3884 First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Arrays | [Java](Arrays/FirstMatchingCharacterFromBothEnds.java), [Go](Arrays/FirstMatchingCharacterFromBothEnds.go) |
+| [#1203 Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Graphs | [Java](Graphs/SortItemsByGroupsRespectingDependencies.java), [Go](Graphs/SortItemsByGroupsRespectingDependencies.go) |
+| [#1202 Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Arrays | [Java](Arrays/SmallestStringWithSwaps.java), [Go](Arrays/SmallestStringWithSwaps.go) |
+| [#1201 Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Math | [Java](Math/UglyNumberIII.java), [Go](Math/UglyNumberIII.go) |
+| [#1357 Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Arrays | [Java](Arrays/ApplyDiscountEveryNOrders.java), [Go](Arrays/ApplyDiscountEveryNOrders.go) |
+| [#331 Verify Preorder Serialization of a Binary Tree](https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree/) | Arrays | [Java](Arrays/VerifyPreorderSerializationOfABinaryTree.java), [Go](Arrays/VerifyPreorderSerializationOfABinaryTree.go) |
+| [#2076 Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Graphs | [Java](Graphs/ProcessRestrictedFriendRequests.java), [Go](Graphs/ProcessRestrictedFriendRequests.go) |
+| [#3947 Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Arrays | [Java](Arrays/MaximumNumberOfItemsFromSaleII.java), [Go](Arrays/MaximumNumberOfItemsFromSaleII.go) |
 | Minimum Changes to Make K Semi-palindromes | Arrays | [Java](Arrays/MinimumChangesToMakeKSemipalindromes.java), [Python](Arrays/MinimumChangesToMakeKSemipalindromes.py), [Go](Arrays/MinimumChangesToMakeKSemipalindromes.go) |
 | Coin Change | Arrays | [Java](Arrays/CoinChange.java), [Python](Arrays/CoinChange.py), [Go](Arrays/CoinChange.go) |
 | Count of Smaller Numbers After Self | Arrays | [Java](Arrays/CountOfSmallerNumbersAfterSelf.java), [Python](Arrays/CountOfSmallerNumbersAfterSelf.py), [Go](Arrays/CountOfSmallerNumbersAfterSelf.go) |
@@ -951,17 +983,19 @@ These solution files cover the latest public accepted submissions exposed by Lee
 
 ## Repository Coverage
 
+Each topic entry groups files with the same name in one folder. File counts include language variants and do not indicate LeetCode acceptance.
+
 | Metric | Count |
 |---|---:|
-| LeetCode profile solved total | 559 |
-| DSA/Trie topic folder entries | 466 |
+| LeetCode profile solved total | 588 |
+| DSA/Trie topic folder entries | 498 |
 | SQL/Shell folder entries | 22 |
-| Repo tracked folder entries | 488 |
+| Repo tracked folder entries | 520 |
 | Problems with Java, Python, and Go | 279 |
-| Total solution files | 1210 |
-| Java solution files | 467 |
+| Total solution files | 1274 |
+| Java solution files | 499 |
 | Python solution files | 294 |
-| Go solution files | 427 |
+| Go solution files | 459 |
 | C++ solution files | 1 |
 | SQL solution files | 17 |
 | TypeScript shell files | 2 |
@@ -971,15 +1005,15 @@ These solution files cover the latest public accepted submissions exposed by Lee
 
 | Topic Folder | Problems |
 |---|---:|
-| Arrays | 223 |
+| Arrays | 249 |
 | Backtracking | 17 |
 | BinarySearch | 10 |
 | Bit Manipulation | 3 |
 | DP | 35 |
-| Graphs | 21 |
+| Graphs | 23 |
 | Intervals | 4 |
 | LinkedList | 21 |
-| Math | 45 |
+| Math | 49 |
 | Matrix | 10 |
 | MySQL | 9 |
 | Shell | 6 |
@@ -989,7 +1023,7 @@ These solution files cover the latest public accepted submissions exposed by Lee
 | Strings | 32 |
 | Trees | 33 |
 | Trie | 3 |
-| Total | 488 |
+| Total | 520 |
 
 ## Pattern Checklist
 

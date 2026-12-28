@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2191: Minimum Number of Food Buckets to Feed the Hamsters
- * Problem Number: 2191
+ * LeetCode Problem 2086: Minimum Number of Food Buckets to Feed the Hamsters
+ * Problem Number: 2086
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/
  *

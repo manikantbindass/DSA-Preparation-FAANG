@@ -67,6 +67,9 @@
  * Space Complexity: O(1) to O(n)
  */
 
+import java.util.ArrayList;
+import java.util.List;
+
 class Solution {
     public boolean isValidSerialization(String preorder) {
         List<String> stk = new ArrayList<>();

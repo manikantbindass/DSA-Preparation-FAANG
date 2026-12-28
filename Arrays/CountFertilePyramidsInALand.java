@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2193: Count Fertile Pyramids in a Land
- * Problem Number: 2193
+ * LeetCode Problem 2088: Count Fertile Pyramids in a Land
+ * Problem Number: 2088
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
  *

@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2184: Check if an Original String Exists Given Two Encoded Strings
- * Problem Number: 2184
+ * LeetCode Problem 2060: Check if an Original String Exists Given Two Encoded Strings
+ * Problem Number: 2060
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
  *

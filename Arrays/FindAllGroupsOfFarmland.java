@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2103: Find All Groups of Farmland
- * Problem Number: 2103
+ * LeetCode Problem 1992: Find All Groups of Farmland
+ * Problem Number: 1992
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/find-all-groups-of-farmland/
  *
@@ -84,6 +84,9 @@
  * Runtime: 0 ms
  * Memory: 42.1 MB
  */
+
+import java.util.ArrayList;
+import java.util.List;
 
 class Solution {
     public int[][] findFarmland(int[][] land) {

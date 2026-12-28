@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 3745: Maximum Number of Items From Sale II
- * Problem Number: 3745
+ * LeetCode Problem 3947: Maximum Number of Items From Sale II
+ * Problem Number: 3947
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/
  *
@@ -98,6 +98,8 @@
  * Runtime: 1 ms
  * Memory: 41.9 MB
  */
+
+import java.util.Arrays;
 
 class Solution {
     public int maximumSaleItems(int[][] items, int budget) {

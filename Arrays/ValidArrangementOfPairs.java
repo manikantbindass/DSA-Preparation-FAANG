@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2201: Valid Arrangement of Pairs
- * Problem Number: 2201
+ * LeetCode Problem 2097: Valid Arrangement of Pairs
+ * Problem Number: 2097
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/valid-arrangement-of-pairs/
  *
@@ -81,6 +81,12 @@
  * Runtime: 2 ms
  * Memory: 42.5 MB
  */
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 class Solution {
     Map<Integer, List<Integer>> g = new HashMap<>();

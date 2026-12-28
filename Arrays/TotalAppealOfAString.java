@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2340: Total Appeal of A String
- * Problem Number: 2340
+ * LeetCode Problem 2262: Total Appeal of A String
+ * Problem Number: 2262
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/total-appeal-of-a-string/
  *
@@ -70,6 +70,8 @@
  * Time Complexity: O(n²) typical DP
  * Space Complexity: O(n) or O(n²)
  */
+
+import java.util.Arrays;
 
 class Solution {
     public long appealSum(String s) {

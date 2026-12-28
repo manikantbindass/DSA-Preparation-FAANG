@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2093: Check If String Is a Prefix of Array
- * Problem Number: 2093
+ * LeetCode Problem 1961: Check If String Is a Prefix of Array
+ * Problem Number: 1961
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/
  *

@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 4212: Toggle Light Bulbs
- * Problem Number: 4212
+ * LeetCode Problem 3842: Toggle Light Bulbs
+ * Problem Number: 3842
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/toggle-light-bulbs/
  *
@@ -70,6 +70,9 @@
  * Runtime: 0 ms
  * Memory: 41.8 MB
  */
+
+import java.util.ArrayList;
+import java.util.List;
 
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {

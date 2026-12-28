@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2227: Sum of Subarray Ranges
- * Problem Number: 2227
+ * LeetCode Problem 2104: Sum of Subarray Ranges
+ * Problem Number: 2104
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/sum-of-subarray-ranges/
  *

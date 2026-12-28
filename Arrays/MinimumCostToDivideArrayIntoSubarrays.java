@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 3765: Minimum Cost to Divide Array Into Subarrays
- * Problem Number: 3765
+ * LeetCode Problem 3500: Minimum Cost to Divide Array Into Subarrays
+ * Problem Number: 3500
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
  *

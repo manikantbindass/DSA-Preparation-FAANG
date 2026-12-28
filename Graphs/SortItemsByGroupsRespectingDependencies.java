@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 1309: Sort Items by Groups Respecting Dependencies
- * Problem Number: 1309
+ * LeetCode Problem 1203: Sort Items by Groups Respecting Dependencies
+ * Problem Number: 1203
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
  *
@@ -72,6 +72,12 @@
  * Runtime: 4 ms
  * Memory: 42.1 MB
  */
+
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Deque;
+import java.util.List;
 
 class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {

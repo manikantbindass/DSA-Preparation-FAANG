@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 1954: Replace All Digits with Characters
- * Problem Number: 1954
+ * LeetCode Problem 1844: Replace All Digits with Characters
+ * Problem Number: 1844
  * Difficulty: Easy
  * Link: https://leetcode.com/problems/replace-all-digits-with-characters/
  *

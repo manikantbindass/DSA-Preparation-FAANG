@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 2393: Match Substring After Replacement
- * Problem Number: 2393
+ * LeetCode Problem 2301: Match Substring After Replacement
+ * Problem Number: 2301
  * Difficulty: Hard
  * Link: https://leetcode.com/problems/match-substring-after-replacement/
  *
@@ -82,6 +82,12 @@
  * Time Complexity: O(n)
  * Space Complexity: O(n)
  */
+
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
 
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {

@@ -1,6 +1,6 @@
 /*
- * LeetCode Problem 1459: Apply Discount Every n Orders
- * Problem Number: 1459
+ * LeetCode Problem 1357: Apply Discount Every n Orders
+ * Problem Number: 1357
  * Difficulty: Medium
  * Link: https://leetcode.com/problems/apply-discount-every-n-orders/
  *
@@ -100,6 +100,9 @@
  * Runtime: 20 ms
  * Memory: 44.3 MB
  */
+
+import java.util.HashMap;
+import java.util.Map;
 
 class Cashier {
     private int i;
