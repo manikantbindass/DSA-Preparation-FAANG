@@ -360,12 +360,10 @@ def render_dashboard(
     progress_value = round(goal_percent)
     latest_contest_title = contest_stats.latest_contest_title or "No public contest history"
 
-    template = """## Progress Dashboard
-
-<!-- LEETCODE-STATS:START -->
+    template = """<!-- LEETCODE-STATS:START -->
 Last synced: {{LAST_SYNCED}}
 
-### 🚀 LeetCode Stats
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> 🚀 LeetCode Stats
 
 ![LeetCode Rank](https://img.shields.io/badge/Rank-{{LEETCODE_RANK_BADGE}}-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Solved](https://img.shields.io/badge/Solved-{{TOTAL_SOLVED}}-22c55e?style=for-the-badge)
@@ -390,7 +388,7 @@ pie showData
     "Hard" : {{HARD_SOLVED}}
 ```
 
-### 🏁 Contest Snapshot
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> 🏁 Contest Snapshot
 
 ![Contest Participation](https://img.shields.io/badge/Participations-{{CONTEST_PARTICIPATIONS_BADGE}}-8b5cf6?style=for-the-badge)
 ![Contest Rating](https://img.shields.io/badge/Contest_Rating-{{CONTEST_RATING_BADGE}}-0ea5e9?style=for-the-badge)
@@ -458,10 +456,13 @@ Public JSON API: [api/leetcode-stats.json]({{PUBLIC_API_URL}})
 
 def update_readme(readme: Path, dashboard: str) -> bool:
     content = readme.read_text(encoding="utf-8")
-    pattern = re.compile(r"## Progress Dashboard\n.*?(?=\n## Repository Map)", re.DOTALL)
-    updated, count = pattern.subn(dashboard, content, count=1)
+    # Leave the section artwork and surrounding navigation outside the sync region.
+    pattern = re.compile(r"<!-- LEETCODE-STATS:START -->.*?<!-- LEETCODE-STATS:END -->", re.DOTALL)
+    if any(content.count(f"<!-- LEETCODE-STATS:{tag} -->") != 1 for tag in ("START", "END")):
+        raise RuntimeError("Expected one pair of README LeetCode stats markers")
+    updated, count = pattern.subn(lambda _: dashboard.rstrip("\n"), content)
     if count != 1:
-        raise RuntimeError("Could not find README Progress Dashboard section")
+        raise RuntimeError("Invalid README LeetCode stats marker order")
 
     if updated == content:
         return False

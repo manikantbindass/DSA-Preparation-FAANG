@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Progress Dashboard</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#171937"/><stop offset="1" stop-color="#37346d"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#acbeff"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.trace{stroke-dasharray:6 94;animation:trace 7s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="953" cy="89" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1035" cy="134" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="879" cy="29" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1038" cy="86" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="946" cy="145" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1017" cy="82" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="887" cy="79" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="846" cy="78" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="932" cy="54" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="981" cy="107" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1143" cy="98" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1031" cy="141" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="924" cy="75" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="976" cy="34" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="986" cy="13" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1126" cy="91" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="932" cy="117" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1139" cy="85" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1064" cy="53" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="989" cy="78" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="874" cy="23" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1153" cy="83" r="1.5" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#acbeff" font-family="Consolas,monospace" letter-spacing="3" font-size="19">04  /  PERFORMANCE</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="61" letter-spacing="-1.6" fill="#fff2dc">Progress<tspan dx="17" fill="#acbeff" font-style="italic">Dashboard</tspan></text>
+<g transform="translate(987 82)" ><path d="M-145 51H140M-145 0H140M-145 -51H140" fill="none" stroke="#acbeff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".25"/>
+<path d="M-143 26H-107L-80 -18L-47 12L-12 -43L21 14L48 -6L89 24L135 -32" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M-143 26H-107L-80 -18L-47 12L-12 -43L21 14L48 -6L89 24L135 -32" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-0s"/>
+<circle cx="-107" cy="26" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="-107" cy="26" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-0s"/>
+<circle cx="-80" cy="-18" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="-80" cy="-18" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-1s"/>
+<circle cx="-47" cy="12" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="-47" cy="12" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-2s"/>
+<circle cx="-12" cy="-43" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="-12" cy="-43" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-3s"/>
+<circle cx="21" cy="14" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="21" cy="14" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-4s"/>
+<circle cx="48" cy="-6" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="48" cy="-6" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-5s"/>
+<circle cx="89" cy="24" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="89" cy="24" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-6s"/>
+<circle cx="135" cy="-32" r="5" fill="#10172b" stroke="#acbeff" stroke-width="2"/><circle cx="135" cy="-32" r="2.75" fill="#fff2be" class="glow" style="animation-delay:-7s"/></g>
+</g>
+</svg>

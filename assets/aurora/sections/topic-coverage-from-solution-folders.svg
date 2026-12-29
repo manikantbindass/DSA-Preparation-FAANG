@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Topic Coverage From Solution Folders</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#0f2630"/><stop offset="1" stop-color="#1b5347"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#9aefd2"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="1125" cy="20" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1080" cy="15" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1069" cy="137" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1167" cy="53" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1099" cy="137" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="871" cy="75" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1017" cy="23" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="904" cy="102" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1048" cy="84" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="967" cy="128" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="988" cy="104" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1066" cy="73" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1147" cy="108" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1131" cy="13" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="901" cy="61" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1107" cy="105" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="993" cy="127" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1073" cy="28" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1132" cy="95" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="913" cy="69" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="955" cy="21" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1087" cy="89" r="1.5" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#9aefd2" font-family="Consolas,monospace" letter-spacing="3" font-size="19">10  /  BREAKDOWN</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="43" letter-spacing="-1.6" fill="#fff2dc" textLength="763" lengthAdjust="spacingAndGlyphs">Topic Coverage From<tspan dx="17" fill="#9aefd2" font-style="italic">Solution Folders</tspan></text>
+<g transform="translate(987 82)" ><rect x="-128" y="23" width="16" height="28" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M-120 31v12" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-0.0s"/>
+<rect x="-98" y="-6" width="16" height="57" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M-90 2v41" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-0.6s"/>
+<rect x="-68" y="-33" width="16" height="84" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M-60 -25v68" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-1.2s"/>
+<rect x="-38" y="3" width="16" height="48" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M-30 11v32" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-1.7999999999999998s"/>
+<rect x="-8" y="-57" width="16" height="108" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M0 -49v92" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-2.4s"/>
+<rect x="22" y="-23" width="16" height="74" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M30 -15v58" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-3.0s"/>
+<rect x="52" y="5" width="16" height="46" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M60 13v30" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-3.5999999999999996s"/>
+<rect x="82" y="-17" width="16" height="68" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M90 -9v52" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-4.2s"/>
+<rect x="112" y="22" width="16" height="29" rx="6" fill="#131931" stroke="#9aefd2" stroke-width="1.8"/>
+<path d="M120 30v13" fill="none" stroke="#9aefd2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-4.8s"/></g>
+</g>
+</svg>

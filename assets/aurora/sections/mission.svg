@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Mission</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#2c1b26"/><stop offset="1" stop-color="#6b3534"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#f6d99e"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.trace{stroke-dasharray:6 94;animation:trace 7s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="954" cy="45" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1142" cy="133" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1130" cy="28" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="839" cy="132" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1115" cy="71" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1073" cy="150" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1076" cy="113" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="910" cy="71" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="910" cy="145" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="840" cy="28" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1135" cy="22" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="848" cy="80" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1137" cy="111" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1051" cy="113" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1128" cy="125" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1020" cy="36" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="902" cy="138" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="965" cy="123" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="987" cy="119" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1030" cy="101" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1132" cy="116" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="951" cy="98" r="1.5" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#f6d99e" font-family="Consolas,monospace" letter-spacing="3" font-size="19">03  /  PURPOSE</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="73" letter-spacing="-1.6" fill="#fff2dc"><tspan fill="url(#ray)" font-style="italic">Mission</tspan></text>
+<g transform="translate(987 82)" ><circle r="18" fill="none" stroke="#f6d99e" stroke-opacity="1.0" stroke-width="1.5"/>
+<circle r="39" fill="none" stroke="#f6d99e" stroke-opacity="0.8" stroke-width="1.5"/>
+<circle r="60" fill="none" stroke="#f6d99e" stroke-opacity="0.6" stroke-width="1.5"/>
+<path d="M-135 54Q-79 13 0 0L102 -48" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M-135 54Q-79 13 0 0L102 -48" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-0s"/>
+<path d="M81 -49L102 -48L90 -30" fill="none" stroke="#f6d99e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(0 0) scale(1.45)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/></g>
+</g>
+</svg>

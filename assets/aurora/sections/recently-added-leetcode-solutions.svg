@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Recently Added LeetCode Solutions</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#2c1928"/><stop offset="1" stop-color="#7c3444"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#ffce91"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.trace{stroke-dasharray:6 94;animation:trace 7s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="949" cy="106" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="897" cy="61" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="855" cy="33" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="959" cy="141" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1038" cy="19" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1082" cy="128" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1086" cy="61" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="878" cy="136" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="843" cy="80" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1041" cy="133" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="891" cy="78" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="865" cy="110" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1026" cy="39" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="862" cy="98" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="877" cy="139" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1097" cy="65" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="905" cy="28" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="852" cy="137" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="932" cy="49" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1066" cy="125" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1118" cy="103" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="902" cy="52" r="1.5" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#ffce91" font-family="Consolas,monospace" letter-spacing="3" font-size="19">08  /  PRACTICE</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="46" letter-spacing="-1.6" fill="#fff2dc" textLength="748" lengthAdjust="spacingAndGlyphs">Recently Added LeetCode<tspan dx="17" fill="#ffce91" font-style="italic">Solutions</tspan></text>
+<g transform="translate(987 82)" ><path d="M-41 -41L-94 0L-41 41" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M-41 -41L-94 0L-41 41" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-0s"/>
+<path d="M41 -41L94 0L41 41" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M41 -41L94 0L41 41" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-3s"/>
+<path d="M17 -55L-17 55" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M17 -55L-17 55" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-1.5s"/></g>
+</g>
+</svg>

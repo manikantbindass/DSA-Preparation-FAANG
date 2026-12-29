@@ -1,5 +1,19 @@
+<a id="top"></a>
+
 <p align="center">
   <img src="assets/aurora/search.svg" width="100%" alt="DSA Preparation for FAANG. Breadth-first search starts at 8, visits 4 and 12, then 2, 6, 10 and 14." />
+</p>
+
+<p align="center">
+  <a href="#mission">Mission</a> &nbsp; · &nbsp;
+  <a href="#progress-dashboard">Dashboard</a> &nbsp; · &nbsp;
+  <a href="#repository-map">Map</a> &nbsp; · &nbsp;
+  <a href="#key-concepts">Concepts</a> &nbsp; · &nbsp;
+  <a href="#topic-summaries">Topics</a> &nbsp; · &nbsp;
+  <a href="#recently-added-leetcode-solutions"><strong>Solutions</strong></a> &nbsp; · &nbsp;
+  <a href="#repository-coverage">Coverage</a> &nbsp; · &nbsp;
+  <a href="#pattern-checklist">Checklist</a> &nbsp; · &nbsp;
+  <a href="#resources">Resources</a>
 </p>
 
 <!-- LEETCODE-AI-SYNC:START -->
@@ -7,7 +21,9 @@
 
 > Auto-maintained by [LeetCode AI Sync](https://github.com/manikantbindass/Leetcode-GitPush-extension) ✨
 
-## 📊 Progress
+<a id="-progress"></a>
+
+<h2><img src="assets/aurora/sections/progress.svg" width="100%" alt="📊 Progress" /></h2>
 
 ![Total](https://img.shields.io/badge/Total-588-4f6ef7?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-150-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-312-f59e0b?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-126-ef4444?style=flat-square)
 
@@ -18,7 +34,9 @@
 | 🔴 Hard   | 126 |
 | **Total** | **588** |
 
-## 🕐 Recent Submissions
+<a id="-recent-submissions"></a>
+
+<h2><img src="assets/aurora/sections/recent-submissions.svg" width="100%" alt="🕐 Recent Submissions" /></h2>
 
 Profile counts are from the [saved LeetCode snapshot](api/leetcode-stats.json) on Dec 28, 2026. Dates below show when the Java solutions were added to GitHub. [Browse the solutions](#recently-added-leetcode-solutions).
 
@@ -52,18 +70,22 @@ Profile counts are from the [saved LeetCode snapshot](api/leetcode-stats.json) o
   <img src="https://img.shields.io/badge/Goal-1000%20Problems-2563eb?style=for-the-badge" alt="1000 problem goal" />
 </p>
 
-## Mission
+<a id="mission"></a>
+
+<h2><img src="assets/aurora/sections/mission.svg" width="100%" alt="Mission" /></h2>
 
 This repository tracks my FAANG-level DSA preparation with Java, Python, and Go implementations, pattern notes, and LeetCode progress from [`manikantbindass`](https://leetcode.com/u/manikantbindass/). The goal is simple: build strong recall, clean implementation habits, and interview-ready problem patterns.
 
 
 
-## Progress Dashboard
+<a id="progress-dashboard"></a>
+
+<h2><img src="assets/aurora/sections/progress-dashboard.svg" width="100%" alt="Progress Dashboard" /></h2>
 
 <!-- LEETCODE-STATS:START -->
 Last synced: 2026-12-29 01:32 UTC
 
-### 🚀 LeetCode Stats
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> 🚀 LeetCode Stats
 
 ![LeetCode Rank](https://img.shields.io/badge/Rank-158048-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Solved](https://img.shields.io/badge/Solved-588-22c55e?style=for-the-badge)
@@ -88,7 +110,7 @@ pie showData
     "Hard" : 126
 ```
 
-### 🏁 Contest Snapshot
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> 🏁 Contest Snapshot
 
 ![Contest Participation](https://img.shields.io/badge/Participations-12-8b5cf6?style=for-the-badge)
 ![Contest Rating](https://img.shields.io/badge/Contest_Rating-2579.7-0ea5e9?style=for-the-badge)
@@ -111,7 +133,9 @@ Public JSON API: [api/leetcode-stats.json](https://raw.githubusercontent.com/man
 > Global ranking and top percentage show `Not available from public API` when LeetCode's public GraphQL returns `null` or `0` for the profile.
 <!-- LEETCODE-STATS:END -->
 
-## Repository Map
+<a id="repository-map"></a>
+
+<h2><img src="assets/aurora/sections/repository-map.svg" width="100%" alt="Repository Map" /></h2>
 
 ```text
 DSA-Preparation-FAANG-/
@@ -140,7 +164,9 @@ DSA-Preparation-FAANG-/
 `-- Manikant-DSA-FAANG-Prep/  Daily logs and extra practice structure
 ```
 
-## Key Concepts
+<a id="key-concepts"></a>
+
+<h2><img src="assets/aurora/sections/key-concepts.svg" width="100%" alt="Key Concepts" /></h2>
 
 Use this section like quick radio-button tabs: pick a concept, then open its panel to review when the algorithm is useful, common signals, and what to remember in interviews.
 
@@ -159,7 +185,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | ○ | [Complexity Graph](#complexity-graph) | Time and space complexity notation reference |
 
 <details id="sliding-window-concept" open>
-<summary><strong>Sliding Window</strong></summary>
+<summary><img src="assets/aurora/sections/signal.svg" width="18" height="18" alt="" /> <strong>Sliding Window</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -171,7 +197,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="two-pointers-concept">
-<summary><strong>Two Pointers</strong></summary>
+<summary><img src="assets/aurora/sections/prism.svg" width="18" height="18" alt="" /> <strong>Two Pointers</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -183,7 +209,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="binary-search-concept">
-<summary><strong>Binary Search</strong></summary>
+<summary><img src="assets/aurora/sections/orbit.svg" width="18" height="18" alt="" /> <strong>Binary Search</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -195,7 +221,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="dynamic-programming-concept">
-<summary><strong>Dynamic Programming</strong></summary>
+<summary><img src="assets/aurora/sections/signal.svg" width="18" height="18" alt="" /> <strong>Dynamic Programming</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -207,7 +233,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="graphs-concept">
-<summary><strong>Graphs</strong></summary>
+<summary><img src="assets/aurora/sections/prism.svg" width="18" height="18" alt="" /> <strong>Graphs</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -219,7 +245,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="backtracking-concept">
-<summary><strong>Backtracking</strong></summary>
+<summary><img src="assets/aurora/sections/orbit.svg" width="18" height="18" alt="" /> <strong>Backtracking</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -231,7 +257,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="monotonic-stack-concept">
-<summary><strong>Monotonic Stack</strong></summary>
+<summary><img src="assets/aurora/sections/signal.svg" width="18" height="18" alt="" /> <strong>Monotonic Stack</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -243,7 +269,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="union-find-concept">
-<summary><strong>Union-Find</strong></summary>
+<summary><img src="assets/aurora/sections/prism.svg" width="18" height="18" alt="" /> <strong>Union-Find</strong></summary>
 
 | What to Know | Details |
 |---|---|
@@ -255,9 +281,9 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="important-algorithms" open>
-<summary><strong>Important Algorithms for Interviews</strong></summary>
+<summary><img src="assets/aurora/sections/orbit.svg" width="18" height="18" alt="" /> <strong>Important Algorithms for Interviews</strong></summary>
 
-### String Algorithms
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> String Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -267,7 +293,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Manacher's Algorithm | Longest palindromic substring | Expand around transformed centers using palindrome radius reuse | O(n) time, O(n) space |
 | Trie | Prefix search, word dictionary, autocomplete, XOR queries | Store characters/bits as tree paths | O(word length) per operation |
 
-### Array Algorithms
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Array Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -276,7 +302,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Kadane's Algorithm | Maximum subarray sum | Track best subarray ending at current index | O(n) |
 | Quickselect | kth largest/smallest | Partition like quicksort but recurse one side | O(n) average |
 
-### Sorting Algorithms
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> Sorting Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -287,7 +313,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Radix Sort | Large integer/string keys with fixed digit length | Sort by each digit using stable counting sort | O(d * (n + b)) |
 | Bucket Sort | Uniformly distributed values | Put values into buckets, sort each bucket | O(n + k) average |
 
-### Searching Algorithms
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> Searching Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -298,7 +324,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | DFS Search | Exhaustive path search, components, recursion trees | Explore one branch fully before returning | O(V + E) |
 | A* Search | Pathfinding with heuristic, grids, games | Prioritize `cost_so_far + estimated_remaining` | Depends on heuristic |
 
-### Divide and Conquer Algorithms
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Divide and Conquer Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -309,7 +335,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Fast Exponentiation | Power, modular exponentiation | Square base and halve exponent | O(log exponent) |
 | Karatsuba Multiplication | Big integer multiplication | Split numbers and reduce multiplication count | O(n^1.585) |
 
-### Graph Algorithms
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> Graph Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -323,7 +349,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Prim | Minimum spanning tree | Grow tree using min edge heap | O(E log V) |
 | Union-Find | Dynamic connectivity, grouping, MST | Path compression plus union by size/rank | Almost O(1) amortized |
 
-### DP Algorithms and Patterns
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> DP Algorithms and Patterns
 
 | Pattern | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -335,7 +361,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Interval DP | Palindromes, matrix chain, burst balloons | Solve smaller intervals before larger intervals | O(n^2) to O(n^3) |
 | Bitmask DP | Small n assignment/subset states | Represent chosen set as bits | O(n * 2^n) |
 
-### Greedy Algorithms
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Greedy Algorithms
 
 | Algorithm / Pattern | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -346,7 +372,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Gas Station | Circular feasibility | Reset start when tank becomes negative | O(n) |
 | Fractional Knapsack | Max value with divisible items | Sort by value density | O(n log n) |
 
-### Backtracking Algorithms
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> Backtracking Algorithms
 
 | Pattern | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -356,7 +382,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | N-Queens | Constraint placement | Track used columns and diagonals | Exponential |
 | Sudoku Solver | Constraint satisfaction | Fill the most constrained empty cell first | Exponential |
 
-### Number Theory Algorithms
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> Number Theory Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -368,7 +394,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Prime Factorization | Divisor count, factor-based problems | Divide by primes up to sqrt(n) | O(sqrt n) basic |
 | Chinese Remainder Theorem | Combine modular equations | Merge congruences with coprime moduli | O(k log n) |
 
-### Bit Manipulation Algorithms
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Bit Manipulation Algorithms
 
 | Algorithm / Trick | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -379,7 +405,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Bitmask DP | Assignment, TSP-style small n | State is the selected set of items | O(n * 2^n) |
 | Prefix XOR | Range XOR, subarray XOR | Store cumulative XOR values | O(n) build, O(1) query |
 
-### Computational Geometry Algorithms
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> Computational Geometry Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -391,7 +417,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Shoelace Formula | Polygon area | Sum cross products of adjacent vertices | O(n) |
 | Closest Pair of Points | Minimum distance among points | Divide and conquer with middle strip | O(n log n) |
 
-### Advanced Algorithms
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> Advanced Algorithms
 
 | Algorithm | Where It Is Used | Best Approach / Key Idea | Typical Complexity |
 |---|---|---|---|
@@ -409,7 +435,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="algorithm-cheat-sheet" open>
-<summary><strong>Algorithm Cheat Sheet</strong></summary>
+<summary><img src="assets/aurora/sections/signal.svg" width="18" height="18" alt="" /> <strong>Algorithm Cheat Sheet</strong></summary>
 
 | If You See This | Think This First | Why |
 |---|---|---|
@@ -429,7 +455,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 | Repeated range updates | Difference Array | Converts many updates into one prefix pass |
 | kth largest/smallest | Heap or Quickselect | Heap is stable O(n log k), quickselect is average O(n) |
 
-### Problem Solving Flow
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Problem Solving Flow
 
 ```text
 1. Read constraints first.
@@ -444,7 +470,7 @@ Use this section like quick radio-button tabs: pick a concept, then open its pan
 </details>
 
 <details id="complexity-graph" open>
-<summary><strong>Time and Space Complexity Graph</strong></summary>
+<summary><img src="assets/aurora/sections/prism.svg" width="18" height="18" alt="" /> <strong>Time and Space Complexity Graph</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -470,9 +496,11 @@ flowchart LR
 
 </details>
 
-## Topic Summaries
+<a id="topic-summaries"></a>
 
-### Dynamic Programming
+<h2><img src="assets/aurora/sections/topic-summaries.svg" width="100%" alt="Topic Summaries" /></h2>
+
+### <img src="assets/aurora/sections/signal.svg" width="24" height="24" alt="" /> Dynamic Programming
 
 DP is about turning repeated choices into stored state. The important skill is defining what one state means before writing loops.
 
@@ -484,7 +512,7 @@ DP is about turning repeated choices into stored state. The important skill is d
 | Subsequence DP | Compare include/exclude or matching characters | Practice target |
 | Knapsack DP | Choose item or skip item under capacity | Practice target |
 
-### Trees
+### <img src="assets/aurora/sections/prism.svg" width="24" height="24" alt="" /> Trees
 
 Tree problems usually become clear after choosing the traversal and deciding what each recursive call returns.
 
@@ -496,7 +524,7 @@ Tree problems usually become clear after choosing the traversal and deciding wha
 | LCA | Use recursion to bubble up matching nodes | Practice target |
 | Serialization | Preserve structure with null markers or level order | Practice target |
 
-### Graphs
+### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> Graphs
 
 Graph questions are about modeling relationships, then picking traversal or connectivity tools.
 
@@ -508,7 +536,9 @@ Graph questions are about modeling relationships, then picking traversal or conn
 | Topological Sort | Directed dependency order with indegrees or DFS states | Practice target |
 | Dijkstra | Weighted shortest path with priority queue | Practice target |
 
-## Recently Added LeetCode Solutions
+<a id="recently-added-leetcode-solutions"></a>
+
+<h2><img src="assets/aurora/sections/recently-added-leetcode-solutions.svg" width="100%" alt="Recently Added LeetCode Solutions" /></h2>
 
 Browse solutions by problem, topic folder, and language. Problem numbers link to LeetCode. The [Progress Dashboard](#progress-dashboard) tracks profile totals separately from the 520 topic entries and 1,274 files in this repository.
 
@@ -985,7 +1015,11 @@ Browse solutions by problem, topic folder, and language. Problem numbers link to
 | Brace Expansion II | Arrays | [Java](Arrays/BraceExpansionII.java), [Go](Arrays/BraceExpansionII.go) |
 | Evaluate the Bracket Pairs of a String | Arrays | [Java](Arrays/EvaluateTheBracketPairsOfAString.java), [Go](Arrays/EvaluateTheBracketPairsOfAString.go) |
 
-## Repository Coverage
+<p align="center"><a href="#top">↑ Back to top</a> &nbsp; · &nbsp; <a href="#recently-added-leetcode-solutions">Solution index</a> &nbsp; · &nbsp; <a href="#topic-coverage-from-solution-folders">Topic coverage</a></p>
+
+<a id="repository-coverage"></a>
+
+<h2><img src="assets/aurora/sections/repository-coverage.svg" width="100%" alt="Repository Coverage" /></h2>
 
 Each topic entry groups files with the same name in one folder. File counts include language variants and do not indicate LeetCode acceptance.
 
@@ -1005,7 +1039,9 @@ Each topic entry groups files with the same name in one folder. File counts incl
 | TypeScript shell files | 2 |
 | Text shell files | 2 |
 
-## Topic Coverage From Solution Folders
+<a id="topic-coverage-from-solution-folders"></a>
+
+<h2><img src="assets/aurora/sections/topic-coverage-from-solution-folders.svg" width="100%" alt="Topic Coverage From Solution Folders" /></h2>
 
 | Topic Folder | Problems |
 |---|---:|
@@ -1029,7 +1065,9 @@ Each topic entry groups files with the same name in one folder. File counts incl
 | Trie | 3 |
 | Total | 520 |
 
-## Pattern Checklist
+<a id="pattern-checklist"></a>
+
+<h2><img src="assets/aurora/sections/pattern-checklist.svg" width="100%" alt="Pattern Checklist" /></h2>
 
 | Pattern | Use Case | Current Focus |
 |---|---|---|
@@ -1041,13 +1079,17 @@ Each topic entry groups files with the same name in one folder. File counts incl
 | Union-Find | Connected components and swappable groups | Graphs |
 | Dynamic Programming | Reused subproblems and state transitions | Grid and stock DP |
 
-## Resources
+<a id="resources"></a>
+
+<h2><img src="assets/aurora/sections/resources.svg" width="100%" alt="Resources" /></h2>
 
 - [NeetCode.io](https://neetcode.io)
 - [Striver's A2Z DSA Course](https://takeuforward.org/strivers-a2z-dsa-course/)
 - [LeetCode](https://leetcode.com)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
 - [Complete Interview Algorithms Guide Notebook](resources/Complete_Interview_Algorithms_Guide.ipynb)
+
+<p align="center"><a href="#top">↑ Back to top</a> &nbsp; · &nbsp; <a href="#important-algorithms">Algorithms</a> &nbsp; · &nbsp; <a href="#algorithm-cheat-sheet">Cheat sheet</a> &nbsp; · &nbsp; <a href="#recently-added-leetcode-solutions">Solutions</a></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,45:2563eb,100:0f172a&height=130&section=footer&animation=twinkling" alt="Animated footer" />

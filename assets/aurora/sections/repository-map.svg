@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Repository Map</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#0d2531"/><stop offset="1" stop-color="#15504d"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#a3ebde"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.trace{stroke-dasharray:6 94;animation:trace 7s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="1151" cy="77" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1016" cy="147" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1071" cy="75" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="859" cy="52" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1023" cy="132" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1027" cy="38" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="960" cy="15" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="943" cy="116" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="926" cy="111" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="869" cy="47" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1149" cy="125" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="900" cy="12" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="940" cy="67" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="918" cy="86" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="934" cy="150" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1153" cy="64" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="933" cy="110" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="844" cy="104" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="917" cy="49" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="866" cy="96" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1141" cy="12" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1180" cy="98" r="0.8" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#a3ebde" font-family="Consolas,monospace" letter-spacing="3" font-size="19">05  /  NAVIGATION</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="64" letter-spacing="-1.6" fill="#fff2dc">Repository<tspan dx="17" fill="#a3ebde" font-style="italic">Map</tspan></text>
+<g transform="translate(987 82)" ><path d="M0 -26V-4H-94V23" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M0 -26V-4H-94V23" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-0s"/>
+<rect x="-123" y="22" width="58" height="32" rx="5" fill="#131931" stroke="#a3ebde" stroke-width="1.8"/>
+<path d="M-114 22v-6h18l7 6" fill="none" stroke="#a3ebde" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 -26V-4H0V23" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M0 -26V-4H0V23" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-2s"/>
+<rect x="-29" y="22" width="58" height="32" rx="5" fill="#131931" stroke="#a3ebde" stroke-width="1.8"/>
+<path d="M-20 22v-6h18l7 6" fill="none" stroke="#a3ebde" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 -26V-4H94V23" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M0 -26V-4H94V23" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-4s"/>
+<rect x="65" y="22" width="58" height="32" rx="5" fill="#131931" stroke="#a3ebde" stroke-width="1.8"/>
+<path d="M74 22v-6h18l7 6" fill="none" stroke="#a3ebde" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-35" y="-58" width="70" height="34" rx="5" fill="#131931" stroke="#a3ebde" stroke-width="1.8"/>
+<path d="M-23 -41H23" fill="none" stroke="#a3ebde" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+</g>
+</svg>

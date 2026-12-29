@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title">
+<title id="title">Resources</title>
+<defs>
+  <linearGradient id="night" x1=".1" x2="1" y2=".5"><stop stop-color="#071326"/><stop offset=".56" stop-color="#261a2b"/><stop offset="1" stop-color="#6e3931"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2=".12"><stop stop-color="#ffe0a3"/><stop offset=".65" stop-color="#ffce89"/><stop offset="1" stop-color="#fff3cd"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="166" rx="22"/></clipPath>
+</defs>
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.trace{stroke-dasharray:6 94;animation:trace 7s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<rect x="6" y="6" width="1188" height="154" rx="18" stroke="url(#ray)" stroke-opacity=".26" fill="none"/>
+<circle cx="1075" cy="80" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1103" cy="101" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1028" cy="14" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1080" cy="82" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1068" cy="70" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="833" cy="49" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1021" cy="53" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="940" cy="27" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="935" cy="31" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1005" cy="115" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="842" cy="27" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1093" cy="69" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1049" cy="125" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1171" cy="120" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1109" cy="92" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1118" cy="53" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="859" cy="55" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="875" cy="114" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="1047" cy="132" r="1.2" fill="#fff7d2" opacity=".45"/><circle cx="1144" cy="110" r="1.5" fill="#fff7d2" opacity=".45"/><circle cx="848" cy="33" r="0.8" fill="#fff7d2" opacity=".45"/><circle cx="1172" cy="78" r="1.2" fill="#fff7d2" opacity=".45"/>
+<path transform="translate(805 53) scale(0.74)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/><path transform="translate(1151 121) scale(0.85)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/>
+<text x="45" y="46" fill="#ffce89" font-family="Consolas,monospace" letter-spacing="3" font-size="19">12  /  LIBRARY</text>
+<text x="42" y="118" font-family="Georgia,serif" font-size="70" letter-spacing="-1.6" fill="#fff2dc"><tspan fill="url(#ray)" font-style="italic">Resources</tspan></text>
+<g transform="translate(987 82)" ><path d="M0 -26Q-40 -57 -102 -46V33Q-40 23 0 53Q40 23 102 33V-46Q40 -57 0 -26Z" fill="none" stroke="url(#ray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/><path d="M0 -26Q-40 -57 -102 -46V33Q-40 23 0 53Q40 23 102 33V-46Q40 -57 0 -26Z" fill="none" stroke="#fff4c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="trace" pathLength="100" style="animation-delay:-0s"/>
+<path d="M0 -26V52" fill="none" stroke="#ffce89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-81 -28q38 -2 63 12M81 -28q-38 -2 -63 12" fill="none" stroke="#ffce89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-0.0s"/>
+<path d="M-81 -12q38 -2 63 12M81 -12q-38 -2 -63 12" fill="none" stroke="#ffce89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-1.4s"/>
+<path d="M-81 4q38 -2 63 12M81 4q-38 -2 -63 12" fill="none" stroke="#ffce89" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="glow" style="animation-delay:-2.8s"/>
+<path transform="translate(0 -48) scale(1.1)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/></g>
+</g>
+</svg>

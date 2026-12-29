@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<style>
+.glow{animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:1}}
+.turn{animation:turn 45s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<circle cx="24" cy="24" r="24" fill="#101930"/>
+<g transform="translate(24 24)" color="#79f6db"><g class="turn"><ellipse rx="20" ry="9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="20" r="3.6" fill="currentColor"/></g><path transform="translate(0 0) scale(0.83)" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13" fill="#ffdf96" class="glow"/></g>
+</svg>
