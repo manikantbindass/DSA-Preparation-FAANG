@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aurora/search.svg" width="100%" alt="DSA Preparation for FAANG. Breadth-first search starts at 8, visits 4 and 12, then 2, 6, 10 and 14." />
+</p>
+
 <!-- LEETCODE-AI-SYNC:START -->
 # 📚 DSA-Preparation-FAANG — LeetCode Solutions
 
@@ -1047,4 +1051,8 @@ Each topic entry groups files with the same name in one folder. File counts incl
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,45:2563eb,100:0f172a&height=130&section=footer&animation=twinkling" alt="Animated footer" />
+</p>
+
+<p align="center">
+  <img src="assets/aurora/path.svg" width="100%" alt="Trace the path. Find the pattern. A pulse traces a route through a graph beneath an eclipse." />
 </p>
