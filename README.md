@@ -83,17 +83,17 @@ This repository tracks my FAANG-level DSA preparation with Java, Python, and Go 
 <h2><img src="assets/aurora/sections/progress-dashboard.svg" width="100%" alt="Progress Dashboard" /></h2>
 
 <!-- LEETCODE-STATS:START -->
-Last synced: 2026-12-31 05:25 UTC
+Last synced: 2026-12-31 13:59 UTC
 
 ### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> 🚀 LeetCode Stats
 
-![LeetCode Rank](https://img.shields.io/badge/Rank-157127-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
+![LeetCode Rank](https://img.shields.io/badge/Rank-156633-2563eb?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Solved](https://img.shields.io/badge/Solved-591-22c55e?style=for-the-badge)
 ![Goal](https://img.shields.io/badge/Goal-591%2F1000-f59e0b?style=for-the-badge)
 
 | Metric | Progress |
 |---|---:|
-| Rank | 157,127 |
+| Rank | 156,633 |
 | Solved | 591 |
 | Easy | 152 |
 | Medium | 312 |
