@@ -83,7 +83,7 @@ This repository tracks my FAANG-level DSA preparation with Java, Python, and Go 
 <h2><img src="assets/aurora/sections/progress-dashboard.svg" width="100%" alt="Progress Dashboard" /></h2>
 
 <!-- LEETCODE-STATS:START -->
-Last synced: 2027-01-01 14:38 UTC
+Last synced: 2027-01-01 23:19 UTC
 
 ### <img src="assets/aurora/sections/orbit.svg" width="24" height="24" alt="" /> 🚀 LeetCode Stats
 
@@ -120,7 +120,7 @@ pie showData
 |---|---:|
 | Participations | 12 |
 | Contest rating | 2579.7 |
-| Global ranking | 1,187 |
+| Global ranking | 1,184 |
 | Top percentage | 0.14% |
 | Latest recorded contest | Weekly Contest 513 |
 | Latest recorded date | 2026-08-02 02:30 UTC |
